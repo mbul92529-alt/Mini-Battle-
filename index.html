@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Mini Battle Arena</title>
+<meta name="description" content="Mini Battle Arena - game battle arena 2D ringan yang dapat dimainkan offline.">
+<link rel="stylesheet" href="style.css"></head>
+<body><div id="wrap">
+<header><h1>⚡ MINI BATTLE ARENA</h1><div class="stats"><div class="pill">❤️ HP: <b id="hp">100</b></div><div class="pill">⭐ Skor: <b id="score">0</b></div><div class="pill">🤖 Bot: <b id="left">6</b></div></div></header>
+<div id="gamebox"><canvas id="c" width="900" height="560"></canvas>
+<div class="overlay" id="start"><div class="panel"><h2>Mini Battle Arena</h2><p>Game arena 2D ringan berbasis HTML5. Hindari bot, arahkan tembakan, dan raih skor tertinggi!</p><p><b>PC:</b> WASD / tombol panah untuk bergerak, mouse untuk membidik dan klik untuk menembak.<br><b>HP:</b> gunakan tombol arah dan tombol TEMBAK.</p><button id="play">MULAI BERMAIN</button></div></div>
+<div class="overlay" id="end" style="display:none"><div class="panel"><h2 id="endtitle">Permainan Selesai</h2><p id="endtext"></p><button id="again">MAIN LAGI</button></div></div></div>
+<div id="touch"><div class="pad">
+<button class="empty">·</button><button data-key="ArrowUp">▲</button><button class="empty">·</button>
+<button data-key="ArrowLeft">◀</button><button class="empty">·</button><button data-key="ArrowRight">▶</button>
+<button class="empty">·</button><button data-key="ArrowDown">▼</button><button class="empty">·</button></div><button class="fire" id="fire">TEMBAK</button></div>
+<p><small>Mode offline • Satu file HTML • Bisa dibuka di browser laptop dan Android.</small></p>
+</div>
+<script src="script.js"></script></body></html>
